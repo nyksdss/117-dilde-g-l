@@ -93,19 +93,12 @@ render.mjs            frame-by-frame MP4 / PNG exporter
 
 \---
 
-## 👋 About us
 
-**CodeSmash** is a creative-coding project by **Rohit**: turning code into things you want to watch, share and rebuild yourself. We make visual experiments with Three.js, shaders and the web, then open-source them so anyone can learn from them and remix them.
 
-If you make something with this, tag us on Instagram [@codesmash.rohit](https://www.instagram.com/codesmash.rohit/). We'd love to see it.
 
-* Instagram: [@codesmash.rohit](https://www.instagram.com/codesmash.rohit/)
-* Website: [codesmash.in](https://codesmash.in)
-* GitHub: [@RohitN22595](https://github.com/RohitN22595)
 
-Made with ❤️ by **Rohit · CodeSmash**
 
-## 📄 License
+
 
 [MIT](LICENSE): free to use, copy, modify and share, including commercially. Just keep the license notice.
 
